@@ -29,6 +29,7 @@ modules:
       - --disable-postproc
       - --disable-avfilter
       - --disable-network
+      - --disable-nvenc
     sources:
       - type: archive
         url: https://github.com/FFmpeg/FFmpeg/archive/refs/tags/n4.4.9.tar.gz
